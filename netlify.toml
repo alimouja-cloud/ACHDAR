@@ -1,4 +1,0 @@
-[[headers]]
-  for = "/*"
-  [headers.values]
-    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.gstatic.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https: blob:; connect-src 'self' https://*.firebasestorage.app https://*.firebaseio.com https://*.googleapis.com https://*.firebaseapp.com https://achdar-171ae.firebasestorage.app; font-src 'self' data:; media-src 'self' https:"
